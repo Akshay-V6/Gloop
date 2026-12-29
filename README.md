@@ -2,6 +2,8 @@
 
 **The little jelly that finds out why your PC is slow.**
 
+**[Download for Windows](https://github.com/Akshay-V6/Gloop/releases/latest/download/Gloop.exe)** (64-bit Windows 10 or 11, under 4 MB, nothing to install)
+
 Your PC lagged a minute ago. Task Manager can only tell you about now. Gloop remembers the last hour, so you can go back and see what caused it, then close the apps that hold memory for nothing. Nothing closes until you say yes.
 
 ![Gloop looking back at a moment when memory was 94% full, with the apps that filled it and the ones worth closing](docs/screenshot.png)
@@ -12,7 +14,7 @@ It lives next to the clock. It's made for weak PCs. One small file for 64-bit Wi
 
 ## Use it
 
-Open `Gloop.exe`. A small jelly appears next to the clock and fills up as your memory does. Windows may tuck it behind the **^** arrow, so drag it out to keep it in view. Windows may also warn about an unknown publisher, because the app isn't signed.
+[Download `Gloop.exe`](https://github.com/Akshay-V6/Gloop/releases/latest) and open it. A small jelly appears next to the clock and fills up as your memory does. Windows may tuck it behind the **^** arrow, so drag it out to keep it in view. Windows may also warn about an unknown publisher, because the app isn't signed.
 
 ![The panel that opens from the taskbar](docs/panel.png)
 
