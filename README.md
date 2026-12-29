@@ -4,7 +4,9 @@
 
 Your PC lagged a minute ago. Task Manager can only tell you about now. Gloop remembers the last hour, so you can go back and see what caused it, then close the apps that hold memory for nothing. Nothing closes until you say yes.
 
-![Gloop's full window, with the last ten minutes and everything that's running](docs/screenshot.png)
+![Gloop looking back at a moment when memory was 94% full, with the apps that filled it and the ones worth closing](docs/screenshot.png)
+
+*Shown with the made-up apps from the demo.*
 
 It lives next to the clock. It's made for weak PCs. One small file for 64-bit Windows 10 and 11, with nothing to install and no account, and nothing leaves your PC.
 
